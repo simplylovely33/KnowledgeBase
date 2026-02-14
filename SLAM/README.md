@@ -1,5 +1,5 @@
 # SLAM-Notes
-This is a README for recoding the knowledge during learning SLAM.
+This is a README for recoding the knowledge during learning Simultaneous Localization and Mapping.
 
 ## Category
 

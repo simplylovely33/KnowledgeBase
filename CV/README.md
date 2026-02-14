@@ -1,6 +1,7 @@
-# ViT-Notes
-This is a README for recoding the knowledge during Vision Transformer learning.
+# CV-Notes
+This is a README for recoding the knowledge during ***Computer Vision*** learning.
 
+# Vision Transformer(ViT)
 ## Prerequisites
 ### Patch Embedding
 First, we need to divide the image into patches and project these regions onto the feature space for obtain the image tokens. The Patch progress as follows:
